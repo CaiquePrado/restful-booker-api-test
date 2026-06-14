@@ -33,8 +33,8 @@ test {
         if (env != null) {
             System.setProperty("env", env as String)
         }
-        println "============ Utilizando ambiente: " + System.getProperty("env", "dev") + " ============ "
-        systemProperty "env", findProperty("env") ?: "dev"
+        println "============ Utilizando ambiente: " + System.getProperty("env", "tst") + " ============ "
+        systemProperty "env", findProperty("env") ?: "tst"
 
     }
 
